@@ -1,6 +1,7 @@
 ### Samples
 - https://github.com/ryanmcdermott/clean-code-javascript
 - https://github.com/jupeter/clean-code-php
+- https://github.com/jbarroso/clean-code **C#**
 - https://github.com/kontur-csharper/clean-code
 - https://kwosu87.gitbooks.io/clean-code
 - https://www.slideshare.net/arturoherrero/clean-code-8036914
