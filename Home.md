@@ -1,3 +1,10 @@
+### TODO
+- Add `Other Resources` section
+- https://github.com/abiodunjames/Awesome-Clean-Code-Resources
+- https://github.com/kkisiele/awesome-clean-code
+- https://github.com/joebew42/study-path
+- https://kwosu87.gitbooks.io/clean-code
+
 ### Samples
 - https://github.com/ryanmcdermott/clean-code-javascript
 - https://github.com/jupeter/clean-code-php
