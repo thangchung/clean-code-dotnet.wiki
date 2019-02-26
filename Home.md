@@ -1,4 +1,5 @@
 ### TODO
+- https://docs.microsoft.com/en-us/aspnet/core/performance/performance-best-practices
 - https://github.com/abiodunjames/Awesome-Clean-Code-Resources
 - https://github.com/kkisiele/awesome-clean-code
 - https://github.com/joebew42/study-path
